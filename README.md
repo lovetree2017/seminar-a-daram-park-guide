@@ -46,7 +46,7 @@
 ## 3. 제출 폴더 구조
 
 ```
-work/seminar-a-daram/
+.                                   # 저장소 루트 (seminar-a-daram-park-guide)
 ├── README.md                       # 이 문서
 ├── 작업로그.md                     # 실제 작업 과정 기록 (도구·프롬프트·수정 이유·후가공·검수)
 ├── ui/
@@ -55,6 +55,8 @@ work/seminar-a-daram/
 │   └── 화면3_상세.png              # 최종 시안 3 — 하늘휴게소 & 카페 상세   (756×1344, 9:16)
 ├── bonus/
 │   └── index.html                  # 보너스: 3화면 클릭 전환 HTML/CSS 프로토타입 (단일 파일)
+├── figma/
+│   └── 화면흐름_Hotspot.png        # Figma 프로토타입 화면 흐름·Hotspot 연결 캡처 (1097×508)
 ├── drafts/                         # 과정 아카이브 (원본·중간 산출물·검수 캡처)
 │   ├── 원본_화면2_하늘공원길찾기_스크린샷.jpg   # Gemini 모바일 스크린샷 원본 (민경 님 제작)
 │   ├── 원본_화면3_하늘휴게소상세.jpg             # Gemini 하늘휴게소 상세 이미지 원본 (민경 님 제작)
@@ -85,7 +87,9 @@ work/seminar-a-daram/
 
 ## 5. Figma 링크
 
-- **Figma 보기 권한 링크**: `[Figma 링크 입력 예정]`
+- **Figma 보기 권한 링크 (누구나 볼 수 있음)**: https://www.figma.com/design/boObVZVlRcerHZIfv3ESwa/다람·아람의-서울-공원-산책-가이드?node-id=0-1&t=CFX2yVD7bC7WyQI1-0
+- **Figma 프로토타입(화면 흐름 클릭 체험) 링크**: https://www.figma.com/proto/boObVZVlRcerHZIfv3ESwa/다람·아람의-서울-공원-산책-가이드?node-id=1-3&t=CFX2yVD7bC7WyQI1-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A3
+- 화면 흐름·Hotspot 캡처: [`figma/화면흐름_Hotspot.png`](./figma/화면흐름_Hotspot.png)
 
 ## 6. 참고 사항
 - 모든 최종 시안 이미지는 **756×1344 px(정확히 9:16) PNG**이며, 3장 모두 같은 목업 프레임·같은 해상도입니다. **최종 제출본은 `ui/` 폴더의 3장**입니다.
